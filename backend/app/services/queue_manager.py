@@ -2,6 +2,9 @@ from datetime import datetime
 from sqlalchemy.orm import Session
 from app.models.queue_event import QueueEvent
 
+
+# FIFO queue logic using database-backed events
+
 class QueueManager:
     def __init__(self, db: Session):
         self.db = db
