@@ -20,7 +20,10 @@ def join_queue(db: Session = Depends(get_db)):
 def serve_queue(db: Session = Depends(get_db)):
     event = db.query(QueueEvent).first()
     if not event:
-        return {"message": "Queue empty", "wait_time_minutes": 0}
+        return {
+            "message": "No customers in queue",
+            "wait_time_minutes": 0
+        }
 
     wait_time = event.position * 2
     db.delete(event)
