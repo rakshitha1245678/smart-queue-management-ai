@@ -3,8 +3,7 @@ import requests
 
 API_URL = "http://127.0.0.1:8000"
 
-st.title("🧠 Smart Queue Management – Admin Panel")
-
+st.caption("Real-time queue monitoring with AI-based wait time prediction")
 # ---- Queue Status ----
 st.subheader("📊 Live Queue Status")
 try:
