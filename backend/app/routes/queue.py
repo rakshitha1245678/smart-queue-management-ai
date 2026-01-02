@@ -11,7 +11,10 @@ def join_queue(db: Session = Depends(get_db)):
     event = QueueEvent(position=position)
     db.add(event)
     db.commit()
-    return {"message": "Joined queue", "position": position}
+    return {
+        "message": "Joined queue successfully",
+        "position": position
+    }
 
 @router.post("/serve")
 def serve_queue(db: Session = Depends(get_db)):
