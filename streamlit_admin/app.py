@@ -1,6 +1,7 @@
 import streamlit as st
 import requests
 
+# Backend API base URL
 API_URL = "http://127.0.0.1:8000"
 
 st.caption("Real-time queue monitoring with AI-based wait time prediction")
