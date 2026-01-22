@@ -1,6 +1,8 @@
 # 🧠 Smart Queue Management System
 
 An AI-assisted smart queue management system built using **FastAPI**, **Streamlit**, and **SQLite** to manage real-time queues and predict customer wait times.
+This project follows a clean backend architecture with separated routes, services, and models.
+
 
 ---
 
