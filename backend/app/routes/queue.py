@@ -3,6 +3,8 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models.queue_event import QueueEvent
 
+# FIFO queue operations using database-backed events
+
 router = APIRouter(prefix="/queue", tags=["Queue"])
 
 @router.post("/join")
