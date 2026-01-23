@@ -1,3 +1,9 @@
+"""
+Smart Queue Management API
+Entry point for FastAPI backend
+"""
+
+
 from fastapi import FastAPI
 from app.database import Base, engine
 from app.routes import queue_router, analytics_router
