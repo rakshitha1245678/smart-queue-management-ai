@@ -1,6 +1,8 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
+# Database connection and session management
+
 DATABASE_URL = "sqlite:///./queue.db"
 
 engine = create_engine(
