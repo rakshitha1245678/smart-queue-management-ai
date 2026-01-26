@@ -33,7 +33,11 @@ st.subheader("⚙️ Queue Actions")
 
 if st.button("➕ Join Queue"):
     res = requests.post(f"{API_URL}/queue/join").json()
-    st.success(res["message"])
+    position = res.get("position", 0)
+
+    st.success(f"Joined queue successfully!")
+    st.info(f"Your position in queue: {position}")
+
 
 if st.button("✅ Serve Next Customer"):
     res = requests.post(f"{API_URL}/queue/serve").json()
